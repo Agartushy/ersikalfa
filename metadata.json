@@ -1,0 +1,8 @@
+{
+  "name": "Grand Line Academy",
+  "description": "Full-stack educational and social coding platform with HTML academy, CodeMirror playground, community publishing, creator profiles, and AI coding assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
